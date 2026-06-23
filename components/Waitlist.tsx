@@ -111,7 +111,7 @@ export default function Waitlist() {
                   style={{ background: "#BBEF5C", color: "#0B0E1A" }}
                 >
                   {loading ? (
-                    <span className="w-4 h-4 border-2 border-[#0B0E1A]/30 border-t-[#0B0E1A] rounded-full animate-spin" />
+                    <span className="w-4 h-4 border-2 border-navy/30 border-t-navy rounded-full animate-spin" />
                   ) : (
                     <>
                       Get access <ArrowRight size={15} />
